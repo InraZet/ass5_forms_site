@@ -1,0 +1,41 @@
+:root{
+  --green-1:#0ea47a;
+  --green-2:#0b8f69;
+}
+
+* { box-sizing: border-box; }
+body{
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #ffffff;
+  color:#1b1f2a;
+}
+
+.fw-800{ font-weight: 800; }
+.bg-gradient-green{
+  background-color: var(--green-1);
+}
+.hero{
+  background: var(--green-1);
+  color: #fff;
+}
+.btn-glass{
+  background: #ffffff;
+  color: var(--green-2);
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 10px;
+}
+.btn-glass:hover{
+  background: #f4f6f8;
+  color: var(--green-2);
+}
+.soft-card{
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(2,7,62,0.06);
+}
+.form-control:focus, .form-select:focus{
+  border-color: var(--green-1);
+  box-shadow: 0 0 0 0.15rem rgba(14,164,122,0.2);
+}
+h1,h2,h3,h4{ letter-spacing: 0.2px; }

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assignment #5 — Формы и Валидация</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-gradient-green shadow-sm">
+  <div class="container"><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="part1.html">Part 1</a></li>
+        <li class="nav-item"><a class="nav-link" href="part2.html">Part 2</a></li>
+        <li class="nav-item"><a class="nav-link" href="registration.html">Part 3</a></li></ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <h2 class="mb-4 fw-800">Part 1. Basic HTML Forms</h2>
+
+  <section class="mb-5">
+    <h4 class="mb-3">Task 0. Simple Contact Form</h4>
+    <div class="row">
+      <div class="col-lg-8">
+        <form class="p-4 soft-card">
+          <div class="mb-3">
+            <label for="name0" class="form-label">Имя</label>
+            <input type="text" id="name0" name="name0" class="form-control" placeholder="Иван Иванов">
+          </div>
+          <div class="mb-3">
+            <label for="email0" class="form-label">Email</label>
+            <input type="email" id="email0" name="email0" class="form-control" placeholder="name@example.com">
+          </div>
+          <div class="mb-3">
+            <label for="msg0" class="form-label">Сообщение</label>
+            <textarea id="msg0" name="msg0" rows="5" class="form-control" placeholder="Коротко опишите вопрос..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h4 class="mb-3">Task 1. HTML5 Validation</h4>
+    <p class="text-secondary">Добавлены встроенные атрибуты <code>required</code>, <code>type</code>, <code>maxlength</code>, <code>minlength</code>, <code>pattern</code>.</p>
+    <div class="row">
+      <div class="col-lg-8">
+        <form class="p-4 soft-card" novalidate>
+          <div class="mb-3">
+            <label for="name1" class="form-label">Имя</label>
+            <input type="text" id="name1" name="name1" class="form-control" placeholder="Иван Иванов"
+                   required minlength="2" maxlength="50" pattern="^[А-Яа-яA-Za-z\s-]+$">
+            <div class="form-text">Только буквы, пробелы и дефисы, 2–50 символов.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email1" class="form-label">Email</label>
+            <input type="email" id="email1" name="email1" class="form-control" placeholder="name@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="msg1" class="form-label">Сообщение</label>
+            <textarea id="msg1" name="msg1" rows="5" class="form-control" placeholder="Сообщение..." required minlength="10" maxlength="500"></textarea>
+            <div class="form-text">10–500 символов.</div>
+          </div>
+          <button type="submit" class="btn btn-success">Проверить</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/validate.js"></script>
+</body>
+</html>
